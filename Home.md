@@ -1,3 +1,5 @@
+Aquí tienes el contenido mejorado con más detalles y formato enriquecido para la Wiki, con los elementos que has mencionado como estilo, imágenes y citas. También incluyo la imagen `infraestructura.png` desde la rama `main` del repositorio:
+
 ---
 
 ## **Home**
@@ -7,18 +9,33 @@
      - Últimos commits y cambios importantes.
      - Enlaces a páginas clave de la Wiki.
 
+---
+
 ## **Introducción**
    - **Propósito**: Introducción al proyecto y sus componentes.
    - **Contenido**:
-     - Descripción general del proyecto: despliegue de infraestructura en AWS utilizando Terraform para soportar una aplicación con componentes móviles (Flutter), web (React) y un backend API.
-     - Breve explicación sobre Terraform y su importancia en la gestión de infraestructura como código.
+     - Este proyecto está diseñado para desplegar infraestructura en AWS utilizando **Terraform**. Su objetivo es soportar una aplicación compuesta por componentes móviles desarrollados en **Flutter**, aplicaciones web desarrolladas en **React** y un **backend API**. 
+     - La infraestructura utiliza **MongoDB Atlas** para la base de datos y **Grafana** para la monitorización de los sistemas.
+     - Terraform, en este contexto, se usa para definir la infraestructura como código, lo que permite gestionar y automatizar el despliegue de recursos en la nube de forma eficiente.
+
+---
 
 ## **Requisitos**
    - **Propósito**: Explicar los requisitos previos para trabajar en el proyecto.
    - **Contenido**:
-     - Requisitos de software: Terraform, AWS CLI, Node.js, MongoDB Atlas, Grafana.
-     - Requisitos de hardware (si es relevante).
-     - Dependencias de terceros.
+     - **Requisitos de software**:
+       - **Terraform**: Para definir y gestionar la infraestructura.
+       - **AWS CLI**: Para interactuar con la plataforma AWS desde la línea de comandos.
+       - **Node.js**: Para el desarrollo y despliegue de la aplicación web React.
+       - **MongoDB Atlas**: Para la gestión de bases de datos en la nube.
+       - **Grafana**: Para la visualización y monitoreo de métricas.
+     - **Requisitos de hardware** (si es relevante):
+       - Recomendación de una máquina con al menos 8GB de RAM para manejar la infraestructura y las aplicaciones sin problemas.
+     - **Dependencias de terceros**:
+       - **Docker**: Para gestionar contenedores.
+       - **Git**: Para la gestión del código fuente.
+
+---
 
 ## **Explicación de Terraform**
    - **Propósito**: Explicar cómo se utiliza Terraform en este proyecto y cómo funciona la infraestructura como código.
@@ -83,8 +100,6 @@
      }
      ```
 
-     - Desplegar recursos para Grafana utilizando claves de MongoDB Atlas.
-
      #### **Módulo `mongodb`**
      Este módulo configura MongoDB Atlas para el almacenamiento de datos.
 
@@ -106,8 +121,6 @@
      }
      ```
 
-     - Despliega un cluster de MongoDB en Atlas con credenciales y parámetros de configuración.
-
      #### **Módulo `web_app`**
      Este módulo configura la infraestructura para la aplicación web (React) en AWS S3.
 
@@ -120,8 +133,6 @@
      }
      ```
 
-     - Despliega la aplicación React en un bucket de S3.
-
      #### **Módulo `mobile_app`**
      Este módulo configura la infraestructura para la aplicación móvil (Flutter) en AWS S3.
 
@@ -133,8 +144,6 @@
        environment     = var.environment
      }
      ```
-
-     - Despliega la aplicación Flutter en un bucket de S3.
 
      #### **Módulo `docker_host`**
      Este módulo configura un host Docker para desplegar las imágenes de la API backend en una instancia EC2.
@@ -152,7 +161,7 @@
      }
      ```
 
-     - Despliega instancias EC2 para ejecutar contenedores Docker con las imágenes de la API.
+---
 
 ## **Estructura del Proyecto**
    - **Propósito**: Descripción de la estructura de archivos y carpetas en el repositorio.
@@ -163,8 +172,27 @@
      - **`modules/`**: Carpeta que contiene los módulos reutilizables para cada componente (Grafana, MongoDB, Docker, etc.).
      - **`terraform.tfvars`**: Archivo para definir los valores de las variables.
 
+---
+
 ## **Diagrama de Infraestructura**
    - **Propósito**: Explicar la arquitectura de la infraestructura.
    - **Contenido**:
-     - Diagrama visual de la infraestructura (S3, EC2, MongoDB Atlas, Grafana, etc.).
-     - Descripción de cómo interactúan los componentes.
+     - A continuación, se muestra el diagrama de la infraestructura de este proyecto:
+       
+       ![Infraestructura](https://raw.githubusercontent.com/tu-repositorio/main/infraestructura.png)
+
+     - Este diagrama visualiza la interacción entre los diferentes componentes de la infraestructura (S3, EC2, MongoDB Atlas, Grafana, etc.), mostrando cómo se comunican entre sí.
+
+---
+
+## **Cómo Contribuir**
+   - **Propósito**: Instrucciones sobre cómo contribuir al proyecto.
+   - **Contenido**:
+     - Para contribuir, por favor sigue estos pasos:
+       1. **Haz un fork del proyecto.**
+       2. **Clona el repositorio a tu máquina local.**
+       3. Realiza las modificaciones necesarias.
+       4. **Haz un commit de los cambios** con un mensaje claro.
+       5. **Crea un pull request** describiendo los cambios y su propósito.
+
+---
