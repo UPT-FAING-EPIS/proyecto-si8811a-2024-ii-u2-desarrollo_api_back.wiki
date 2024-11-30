@@ -1,60 +1,95 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wiki Proyecto</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
 
-  <!-- Sidebar -->
-  <div class="sidebar">
-    <h2 class="sidebar-title">Menú de Navegación</h2>
-    <ul class="sidebar-menu">
-      <li><a href="#introduccion">Introducción</a></li>
-      <li><a href="#infraestructura">Infraestructura</a></li>
-      <li><a href="#docker">Docker</a></li>
-      <li><a href="#monitorizacion">Monitorización</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </div>
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #2c3e50;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
 
-  <!-- Main Content Area -->
-  <div class="main-content">
-    <section id="introduccion">
-      <h1>Introducción</h1>
-      <p>Bienvenidos a la wiki del proyecto SI8811A 2024-II U1. Aquí encontrarás toda la documentación relacionada con el desarrollo, infraestructura y herramientas utilizadas.</p>
-    </section>
+.sidebar-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
 
-    <section id="infraestructura">
-      <h1>Infraestructura</h1>
-      <p>Detalles sobre la infraestructura utilizada en el proyecto...</p>
-    </section>
+.sidebar-menu {
+  list-style-type: none;
+  padding: 0;
+}
 
-    <section id="docker">
-      <h1>Docker</h1>
-      <p>Información sobre cómo se utilizan los contenedores Docker en este proyecto...</p>
-    </section>
+.sidebar-menu li {
+  margin: 15px 0;
+}
 
-    <section id="monitorizacion">
-      <h1>Monitorización</h1>
-      <p>Descripción de las herramientas de monitorización implementadas...</p>
-    </section>
+.sidebar-menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  display: block;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
 
-    <section id="contacto">
-      <h1>Contacto</h1>
-      <p>Si tienes alguna pregunta, no dudes en ponerte en contacto con nosotros...</p>
-    </section>
-  </div>
+.sidebar-menu a:hover {
+  background-color: #34495e;
+}
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>&copy; 2024 Proyecto SI8811A | Todos los derechos reservados.</p>
-    <div class="footer-links">
-      <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
-    </div>
-  </footer>
+/* Main Content Area */
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+}
 
-</body>
-</html>
+h1 {
+  font-size: 28px;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+.footer {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer a {
+  color: #3498db;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
