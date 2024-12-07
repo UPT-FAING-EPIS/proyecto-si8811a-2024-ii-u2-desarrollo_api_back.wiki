@@ -10,7 +10,7 @@
   - [Despliegue 🚀](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#despliegue-)
   - [Gracias por leer!](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#-gracias-por-leer-)
 
-## 📚 **Índice de la Documentación V02-TERRAFORM**
+## 📚 **Índice de la Infraestructura Terraform V2**
 
 - [V02-TERRAFORM 🌍](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V02%E2%80%90TERRAFORM)
   - [1. Actualización de Proveedores 🔌](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V02%E2%80%90TERRAFORM#1-actualizaci%C3%B3n-de-proveedores)
