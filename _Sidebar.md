@@ -1,37 +1,15 @@
 
+## 📚 **Índice de la Documentación V1**
 
-## 📚 Índice
-
-
-### 📌 **Inicio**
-Bienvenido a la documentación del proyecto. Aquí encontrarás todos los detalles sobre cómo configurar y desplegar la infraestructura de este proyecto usando Terraform.
-
-### 🚀 **V01-TERRAFORM**
-Configura los recursos de infraestructura en la nube, como AWS, MongoDB Atlas, y Grafana, para soportar las aplicaciones web y móviles.
-
-#### 🔑 **Proveedores**
-Define los proveedores necesarios como AWS, MongoDB Atlas y Grafana.
-
-#### 🛠️ **Módulos**
-Conoce los módulos utilizados para gestionar los recursos en la nube.
-
-#### 🧑‍💻 **Variables**
-Revisa las variables definidas en el archivo `variables.tf`.
-
-### ⚙️ **Despliegue**
-Pasos para desplegar la infraestructura utilizando Terraform.
-
-### 📂 **Recursos Adicionales**
-Accede a más recursos relacionados con el proyecto.
-
-#### 🌐 **GitHub Repositorio**
-Accede al repositorio del proyecto para ver el código fuente y contribuciones.
-
-#### 📘 **Documentación**
-Explora más documentación y tutoriales para guiarte en la implementación.
-
-### 📞 **Contacto**
-Si tienes preguntas o comentarios, contáctanos a través de [[tu-email@dominio.com](mailto:tu-email@dominio.com)](mailto:tu-email@dominio.com).
-
----
+- [[V01-TERRAFORM 🌍](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM)
+  - [[Estructura de Archivos 🗂️](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#estructura-de-archivos-%EF%B8%8F)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#estructura-de-archivos-%EF%B8%8F)
+    - [**main.tf** 📄](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#main-tf)
+      - [**Proveedores** 🔌](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#proveedores)
+      - [**Proveedores Configurados** ⚙️](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#proveedores-configurados)
+      - [**Módulos** 🛠️](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#módulos)
+    - [**variables.tf** 🔑](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#variables-tf)
+      - [[Variables Definidas 📝](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#variables-definidas)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#variables-definidas)
+  - [[Despliegue 🚀](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#despliegue)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#despliegue)
+    - [[Inicialización de Terraform](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#inicializaci%C3%B3n-de-terraform)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#inicialización-de-terraform)
+    - [[Aplicación de la Configuración](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#aplicaci%C3%B3n-de-la-configuraci%C3%B3n)](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#aplicación-de-la-configuración)
 
