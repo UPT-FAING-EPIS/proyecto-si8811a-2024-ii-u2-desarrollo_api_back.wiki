@@ -1,4 +1,3 @@
-Aquí tienes la documentación en formato Markdown con los emojis para hacerla más llamativa, lista para tu Wiki de GitHub sobre el archivo `V01-TERRAFORM`:
 
 ---
 
