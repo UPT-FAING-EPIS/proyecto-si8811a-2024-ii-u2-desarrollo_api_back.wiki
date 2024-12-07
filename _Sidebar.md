@@ -1,4 +1,4 @@
-## 📚 **Índice de la Documentación V1**
+## 📚 **Índice de la Infraestructura Terraform V1**
 
 - [V01-TERRAFORM 🌍](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM)
   - [Estructura de Archivos 🗂️](https://github.com/UPT-FAING-EPIS/proyecto-si8811a-2024-ii-u2-desarrollo_api_back/wiki/V01%E2%80%90TERRAFORM#estructura-de-archivos-%EF%B8%8F)
